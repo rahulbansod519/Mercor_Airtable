@@ -1,0 +1,5 @@
+pyairtable
+python-dotenv
+requests
+google-generativeai
+tenacity
